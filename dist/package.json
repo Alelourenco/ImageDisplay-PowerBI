@@ -1,0 +1,17 @@
+{
+		"version": "1.0.0.0",
+		"author": {"name":"alexandre","email":"alexandre.2.lourenco@outlook.com"},
+		"resources": [
+			{
+				"resourceId": "rId0",
+				"sourceType": 5,
+				"file": "resources/imageDisplayVisual.pbiviz.json"
+			}
+		],
+		"visual": {"name":"imageDisplayVisual","displayName":"ImageDisplayVisual","guid":"imageDisplayVisual","visualClassName":"Visual","version":"1.0.0.0","description":"Image display visual for Power BI","supportUrl":"https://www.linkedin.com/in/alexandre-lourencodatasciencie/","gitHubUrl":"https://github.com/Alelourenco"},
+		"metadata": {
+			"pbivizjson": {
+				"resourceId": "rId0"
+			}
+		}
+	}
